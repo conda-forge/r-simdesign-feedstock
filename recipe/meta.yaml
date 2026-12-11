@@ -1,15 +1,15 @@
-{% set version = "2.26" %}
+{% set version = "2.29" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-simdesign
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/SimDesign_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/SimDesign/SimDesign_{{ version }}.tar.gz
-  sha256: 49981c77da2214e47763a60d4e3f3386761f864e3c7fd3b711bc54d49045291e
+  sha256: d920afece3e816585803b06ade23e5f75f4d858f979325d6337117dc2be7bd85
 
 build:
   number: 0
